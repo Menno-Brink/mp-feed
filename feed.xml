@@ -1,19 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <admarkt:ads xmlns:admarkt="http://admarkt.marktplaats.nl/schemas/1.0">
   <admarkt:ad>
-    <admarkt:vendorId>L087W017031A05</admarkt:vendorId>
-    <admarkt:title>Tre ci Luce (niet meer gebruiken) NUUR 70 C-W1 Wandlamp alu…</admarkt:title>
-    <admarkt:description><![CDATA[<p>NUUR 70 C-W1</p><ul><li><strong>Merk:</strong> Tre ci Luce (niet meer gebruiken)</li><li><strong>Artikelcode:</strong> 017031A.05</li><li><strong>Fitting:</strong> G5</li><li><strong>Vermogen:</strong> 24 W</li><li><strong>Afmetingen:</strong> H 6 cm x B 59.5 cm x L 20 cm</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1622</admarkt:categoryId>
-    <admarkt:price>18029</admarkt:price>
+    <admarkt:vendorId>MP-0001</admarkt:vendorId>
+    <admarkt:title>Philips Master TL5 HO 24W 830 G5 warmwit - 21 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Philips Master TL5 HO (high output) tl-buizen, 24 watt.</p><p>Lichtkleur 830: 3000K, warmwit. Fitting G5.</p><p>U koopt de hele set van 21 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Philips</li></ul><p>Op voorraad: 21 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>3000</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/5/a/45a7764ccc0b3/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/5/a/45a7761f7f1cf/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/5/a/45a776ce4da81/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0001/281d9a3f37d1.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -22,21 +20,23 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Tre ci Luce (niet meer gebruiken)</admarkt:brand>
+    <admarkt:brand>Philips</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L02920218228A</admarkt:vendorId>
-    <admarkt:title>Delta Light Center 70 Aluminium UC Spot aluminium</admarkt:title>
-    <admarkt:description><![CDATA[<p>Zolang de voorraad strekt. UC</p><ul><li><strong>Merk:</strong> Delta Light</li><li><strong>Artikelcode:</strong> 202 18 22 A UC</li><li><strong>Fitting:</strong> BA15d</li><li><strong>Vermogen:</strong> 50 W</li><li><strong>Afmetingen:</strong> H 11.2 cm x Ø 12.3 cm</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>2762</admarkt:categoryId>
-    <admarkt:price>2299</admarkt:price>
+    <admarkt:vendorId>MP-0002</admarkt:vendorId>
+    <admarkt:title>Philips Master PL-L 24W 830 4-pins 2G11 - 10 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Philips Master PL-L 4P compacte tl-lampen, 24 watt, 1800 lumen.</p><p>Lichtkleur 830: 3000K, warmwit. Fitting 2G11, 4-pins.</p><p>U koopt de hele set van 10 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Philips</li></ul><p>Op voorraad: 10 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>3000</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/4/7/44708f9468797/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0002/8379732dd714.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0002/2177c87ea25c.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0002/91f3613e3e31.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -45,23 +45,22 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Delta Light</admarkt:brand>
+    <admarkt:brand>Philips</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L129H017106AREU</admarkt:vendorId>
-    <admarkt:title>KDLN E.T.A. SAT Hanglamp oranje</admarkt:title>
-    <admarkt:description><![CDATA[<p>Eta Sat Orange Suspension</p><ul><li><strong>Merk:</strong> KDLN</li><li><strong>Artikelcode:</strong> 017106AREU</li><li><strong>Fitting:</strong> E27</li><li><strong>Lichtbron:</strong> QT32 230V halogeen buisvorm</li><li><strong>IP-waarde:</strong> IP20</li><li><strong>Afmetingen:</strong> H 54 cm x B 60 cm x L 80 cm</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1258</admarkt:categoryId>
-    <admarkt:price>46319</admarkt:price>
+    <admarkt:vendorId>MP-0003</admarkt:vendorId>
+    <admarkt:title>Osram CFL Square 28W 3500K GR10q</admarkt:title>
+    <admarkt:description><![CDATA[<p>Osram CFL Square, vierkante compacte tl-lamp van 28 watt, 2050 lumen.</p><p>Lichtkleur 3500K, wit. Fitting GR10q.</p><p>Het gaat om 1 stuk.</p><ul><li><strong>Merk:</strong> Osram</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>750</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/9/e/9/9e9e4f0ad8989/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/5/b/b/5bbf20a08dae4/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/6/4/8/64821f4d2f3ca/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0003/474d68b76599.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0003/e319c22d9b80.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -70,21 +69,23 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>KDLN</admarkt:brand>
+    <admarkt:brand>Osram</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L238CCSW4G</admarkt:vendorId>
-    <admarkt:title>Nordic Light NL Power Track draadophanging uc Rails, Tracks…</admarkt:title>
-    <admarkt:description><![CDATA[<p>NL Power Track draadophanging uc</p><ul><li><strong>Merk:</strong> Nordic Light</li><li><strong>Artikelcode:</strong> CCSW4G</li><li><strong>Afmetingen:</strong> L 400 cm</li></ul><p>Op voorraad: 6 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1265</admarkt:categoryId>
-    <admarkt:price>484</admarkt:price>
+    <admarkt:vendorId>MP-0004</admarkt:vendorId>
+    <admarkt:title>Osram Dulux L 36W 827 2G11 extra warmwit - 4 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Osram Dulux L compacte tl-lampen, 36 watt, 2900 lumen.</p><p>Lichtkleur 827: 2700K, extra warmwit. Fitting 2G11, 4-pins.</p><p>U koopt de hele set van 4 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Osram</li></ul><p>Op voorraad: 4 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2000</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/6/7/e/67ee11e02a45b/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0004/6ebe51d9e192.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0004/b1f4df85b2b2.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0004/516bcf3d56b7.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -93,21 +94,22 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Nordic Light</admarkt:brand>
+    <admarkt:brand>Osram</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L052990371</admarkt:vendorId>
-    <admarkt:title>Brink V-merk 3-circuit track-straight connector white Rails…</admarkt:title>
-    <admarkt:description><![CDATA[<p>3-circuit track-straight connector white</p><ul><li><strong>Merk:</strong> Brink V-merk</li><li><strong>Artikelcode:</strong> 99,037,1</li></ul><p>Op voorraad: 13 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1265</admarkt:categoryId>
-    <admarkt:price>726</admarkt:price>
+    <admarkt:vendorId>MP-0005</admarkt:vendorId>
+    <admarkt:title>Dura T5 tl-buis 14W 3000K 549 mm G5 - 3 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Duralamp T5 tl-buizen, 14 watt, 1350 lumen, lengte 549 mm.</p><p>Lichtkleur 3000K, warmwit. Fitting G5.</p><p>Fabriekscode 1483FH.</p><p>U koopt de hele set van 3 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Duralamp</li></ul><p>Op voorraad: 3 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>1000</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/a/7/0/a705bfe8c4a98/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0005/1dccbc869501.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0005/3c1bd035fcdf.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -116,21 +118,23 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Brink V-merk</admarkt:brand>
+    <admarkt:brand>Duralamp</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L108OBHMAS</admarkt:vendorId>
-    <admarkt:title>Steng Licht FAILLIET BEGIN 2023 Half Big Brigg UC Wandlamp…</admarkt:title>
-    <admarkt:description><![CDATA[<p>Half Big Brigg R7s alu structuur</p><ul><li><strong>Merk:</strong>  Steng Licht  FAILLIET BEGIN 2023</li><li><strong>Artikelcode:</strong> OBHMAS UC</li><li><strong>Fitting:</strong> R7s 118mm</li><li><strong>Vermogen:</strong> 300 W</li><li><strong>IP-waarde:</strong> IP20</li><li><strong>Afmetingen:</strong> H 6 cm x B 20 cm x L 16 cm</li></ul><p>Op voorraad: 7 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1622</admarkt:categoryId>
-    <admarkt:price>16556</admarkt:price>
+    <admarkt:vendorId>MP-0006</admarkt:vendorId>
+    <admarkt:title>Osram LEDinestra 6W S14d 2700K mat buislamp led</admarkt:title>
+    <admarkt:description><![CDATA[<p>Osram LEDinestra, matte led-buislamp van 6 watt (vergelijkbaar met 40 watt), 470 lumen.</p><p>Lichtkleur 2700K, warmwit. Fitting S14d (1 aansluiting in het midden), 220-240V.</p><p>Niet dimbaar. De doos is open geweest.</p><p>Het gaat om 1 stuk.</p><ul><li><strong>Merk:</strong> Osram</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>1250</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/4/8/4481a241541fd/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0006/809cdef46ff3.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0006/a2be877ac902.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0006/697ca06ace94.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -139,21 +143,23 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Steng Licht FAILLIET BEGIN 2023</admarkt:brand>
+    <admarkt:brand>Osram</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L012S80026003</admarkt:vendorId>
-    <admarkt:title>Tekna Lilley Dark bronce Spot brons</admarkt:title>
-    <admarkt:description><![CDATA[<p>Lilley Dark bronce</p><ul><li><strong>Merk:</strong> Tekna</li><li><strong>Artikelcode:</strong> 800.26.1003 UC</li><li><strong>Fitting:</strong> BA15d</li><li><strong>Lichtbron:</strong> QR-70 12V halogeenreflectorlamp 70mm</li><li><strong>Vermogen:</strong> 50 W</li><li><strong>IP-waarde:</strong> IP20</li><li><strong>Afmetingen:</strong> H 11.7 cm x Ø 6.6 cm</li></ul><p>Op voorraad: 2 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>2762</admarkt:categoryId>
-    <admarkt:price>6711</admarkt:price>
+    <admarkt:vendorId>MP-0007</admarkt:vendorId>
+    <admarkt:title>Osram Dulux L 18W 830 2G11 warmwit - 8 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Osram Dulux L compacte tl-lampen, 18 watt, 1200 lumen.</p><p>Lichtkleur 830: 3000K, warmwit. Fitting 2G11, 4-pins.</p><p>U koopt de hele set van 8 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Osram</li></ul><p>Op voorraad: 8 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>3000</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/9/7/4979a315c0e7c/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0007/bd93ce36dc10.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0007/49b6cf9704d9.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0007/0eba9263d2e5.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -162,23 +168,22 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Tekna</admarkt:brand>
+    <admarkt:brand>Osram</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L0292021923W</admarkt:vendorId>
-    <admarkt:title>Delta Light Mini Carree ST S1 Wit (UC) Spot wit</admarkt:title>
-    <admarkt:description><![CDATA[<p>Mini Carree ST S1 Wit (foto is aluminium) UC</p><ul><li><strong>Merk:</strong> Delta Light</li><li><strong>Artikelcode:</strong> 202 19 23 W UC</li><li><strong>Fitting:</strong> GU4 / MR11</li><li><strong>Lichtbron:</strong> QR-CBC35 12V halogeen reflectorlamp 35mm</li><li><strong>Vermogen:</strong> 35 W</li><li><strong>IP-waarde:</strong> IP20</li><li><strong>Afmetingen:</strong> H 13 cm x B 5.6 cm x L 5.6 cm</li></ul><p>Op voorraad: 8 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>2762</admarkt:categoryId>
-    <admarkt:price>2057</admarkt:price>
+    <admarkt:vendorId>MP-0008</admarkt:vendorId>
+    <admarkt:title>Philips Master PL-L 24W 830 4-pins 2G11 - 2 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Philips Master PL-L 4P compacte tl-lampen, 24 watt, 1800 lumen.</p><p>Lichtkleur 830: 3000K, warmwit. Fitting 2G11, 4-pins.</p><p>U koopt de hele set van 2 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Philips</li></ul><p>Op voorraad: 2 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>750</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/2/0/f/20f01adedf5f9/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/b/1/0/b1063cd66016f/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/c/c/c/ccc8ae9c438e7/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0008/04a7d5daf0ef.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0008/550088f88c3b.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -187,21 +192,22 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Delta Light</admarkt:brand>
+    <admarkt:brand>Philips</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L01000319</admarkt:vendorId>
-    <admarkt:title>Cini&amp;Nils MiniTenso FariUno Rails, Tracks &amp; Kabelsystem chr…</admarkt:title>
-    <admarkt:description><![CDATA[<p>MiniTenso Fari Uno chrome</p><ul><li><strong>Merk:</strong> Cini&amp;Nils</li><li><strong>Artikelcode:</strong> 319L</li><li><strong>Fitting:</strong> GU10</li><li><strong>Vermogen:</strong> 4.6 W</li><li><strong>Lichtkleur:</strong> 2700 K</li><li><strong>Lichtopbrengst:</strong> 350 lm</li><li><strong>IP-waarde:</strong> IP20</li><li><strong>Afmetingen:</strong> H 9.5 cm x B 15.8 cm x Ø 10.7 cm</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1265</admarkt:categoryId>
-    <admarkt:price>10769</admarkt:price>
+    <admarkt:vendorId>MP-0009</admarkt:vendorId>
+    <admarkt:title>Philips TL5 Circular 60W 830 ronde tl-lamp 2GX13</admarkt:title>
+    <admarkt:description><![CDATA[<p>Philips Master TL5 Circular, ronde tl-lamp van 60 watt, 5000 lumen.</p><p>Lichtkleur 830: 3000K, warmwit. Fitting 2GX13.</p><p>Het gaat om 1 stuk.</p><ul><li><strong>Merk:</strong> Philips</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2500</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/4/7/44708d605f229/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0009/9c98d12a9ab5.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0009/01a3bf41f039.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -210,21 +216,22 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Cini&amp;Nils</admarkt:brand>
+    <admarkt:brand>Philips</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L104230100502</admarkt:vendorId>
-    <admarkt:title>Brick in the Wall Indox 50 Mini Hal Spot wit</admarkt:title>
-    <admarkt:description><![CDATA[<p>Indox 50 Mini Hal inbouwspot, 50W QR-CBC51 12V, excl. transo</p><ul><li><strong>Merk:</strong> Brick in the Wall</li><li><strong>Artikelcode:</strong> 221 10 051</li><li><strong>Fitting:</strong> GU5-3 / MR16</li><li><strong>Lichtbron:</strong> QR-CBC51 12V halogeen reflectorlamp  51mm</li><li><strong>Vermogen:</strong> 50 W</li><li><strong>IP-waarde:</strong> IP44</li><li><strong>Afmetingen:</strong> H 9.1 cm x B 11 cm x L 14 cm</li></ul><p>Op voorraad: 4 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>2762</admarkt:categoryId>
-    <admarkt:price>6028</admarkt:price>
+    <admarkt:vendorId>MP-0010</admarkt:vendorId>
+    <admarkt:title>Dura Softlight gloeilamp 60W E27 - 10 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Dura Softlight gloeilampen, 60 watt.</p><p>Fitting E27, 230V.</p><p>Fabriekscode 1D00579E.</p><p>U koopt de hele set van 10 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Duralamp</li></ul><p>Op voorraad: 10 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>1500</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/0/7/a/07a06716c99ce/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0010/80dbef1c92b0.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0010/93452a4feda1.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -233,23 +240,23 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Brick in the Wall</admarkt:brand>
+    <admarkt:brand>Duralamp</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L0292796145</admarkt:vendorId>
-    <admarkt:title>Delta Light Ultra Cool X wandlamp UC Wand Tuinverlichting w…</admarkt:title>
-    <admarkt:description><![CDATA[<p>Ultra Cool X wandlamp, QT14 40W, 230V UC</p><ul><li><strong>Merk:</strong> Delta Light</li><li><strong>Artikelcode:</strong> 279 61 45 UC</li><li><strong>Fitting:</strong> G9</li><li><strong>Lichtbron:</strong> QT14 230V halogeen steeklampje</li><li><strong>Vermogen:</strong> 40 W</li><li><strong>IP-waarde:</strong> IP54</li><li><strong>Afmetingen:</strong> H 15 cm x Ø 9 cm</li></ul><p>Op voorraad: 2 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>281</admarkt:categoryId>
-    <admarkt:price>15499</admarkt:price>
+    <admarkt:vendorId>MP-0011</admarkt:vendorId>
+    <admarkt:title>Osram Dulux T/E Plus 32W 830 GX24q-3 - 9 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Osram Dulux T/E Plus compacte tl-lampen, 32 watt, 2400 lumen.</p><p>Lichtkleur 3000K, warmwit. Fitting GX24q-3, 4-pins.</p><p>U koopt de hele set van 9 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Osram</li></ul><p>Op voorraad: 9 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>3500</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/a/5/f/a5f6c576bd967/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/b/0/4b06449103548/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/5/2/4/524670d32fcbc/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0011/6d3dcd3ca9b5.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0011/f016f2547634.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0011/2b93fc9c68e6.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -258,21 +265,23 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Delta Light</admarkt:brand>
+    <admarkt:brand>Osram</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L185W312866</admarkt:vendorId>
-    <admarkt:title>SLV by Output Ossa UC Wandlamp wit</admarkt:title>
-    <admarkt:description><![CDATA[<ul><li><strong>Merk:</strong> SLV by Output</li><li><strong>Artikelcode:</strong> 151451 UC</li><li><strong>Fitting:</strong> R7s 78mm</li><li><strong>Lichtbron:</strong> QT-DE12 230V staafhalogeen</li><li><strong>Vermogen:</strong> 100 W</li><li><strong>IP-waarde:</strong> IP20</li><li><strong>Afmetingen:</strong> H 7 cm x B 8 cm x L 18 cm</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1622</admarkt:categoryId>
-    <admarkt:price>4834</admarkt:price>
+    <admarkt:vendorId>MP-0012</admarkt:vendorId>
+    <admarkt:title>Osram Halogen Eco 70W (92W) E27 helder - 12 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Osram Halogen Eco Classic A lampen, 70 watt (vergelijkbaar met 92 watt), 1200 lumen.</p><p>Lichtkleur 2800K. Fitting E27, 230V.</p><p>Type 64547 A ECO.</p><p>U koopt de hele set van 12 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Osram</li></ul><p>Op voorraad: 12 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2000</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/3/0/3/303826f5055a5/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0012/903f3ba643f7.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0012/d5b96c3f3c2c.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0012/393a8f1f9a25.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -281,25 +290,23 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:gtin>4024163128667</admarkt:gtin>
-    <admarkt:brand>SLV by Output</admarkt:brand>
+    <admarkt:brand>Osram</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L095T13WI</admarkt:vendorId>
-    <admarkt:title>Santa &amp; Cole Americana tafellamp UC Tafellamp wit</admarkt:title>
-    <admarkt:description><![CDATA[<p>Americana tafellamp, A60, wit stoffen kap</p><ul><li><strong>Merk:</strong> Santa &amp; Cole</li><li><strong>Artikelcode:</strong> AMETA01UC</li><li><strong>Fitting:</strong> E27</li><li><strong>Lichtbron:</strong> LED retrofit</li><li><strong>Vermogen:</strong> 4.5 W</li><li><strong>IP-waarde:</strong> IP20</li><li><strong>Afmetingen:</strong> H 54 cm x B 46 cm x Ø 20 cm</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1260</admarkt:categoryId>
-    <admarkt:price>35995</admarkt:price>
+    <admarkt:vendorId>MP-0013</admarkt:vendorId>
+    <admarkt:title>Osram Halogen Eco 105W (135W) E27 helder - 13 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Osram Halogen Eco Classic A lampen, 105 watt (vergelijkbaar met 135 watt), 1900 lumen.</p><p>Lichtkleur 2900K. Fitting E27, 230V.</p><p>Type 64548 A ECO.</p><p>U koopt de hele set van 13 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Osram</li></ul><p>Op voorraad: 13 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2000</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/3/7/7/37781d92b14cc/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/0/9/e/09ebd1a88bc54/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/b/6/2/b628deb0dcc51/original.png"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/b/a/4/ba47eb229c240/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0013/3220ba301f30.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0013/268ac2a19312.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0013/ec36bf7b8104.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -308,22 +315,23 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Santa &amp; Cole</admarkt:brand>
+    <admarkt:brand>Osram</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>SALE022915851</admarkt:vendorId>
-    <admarkt:title>Kreon Onn-Air indrect/direct Hanglamp wit</admarkt:title>
-    <admarkt:description><![CDATA[<ul><li><strong>Merk:</strong> Kreon</li><li><strong>Artikelcode:</strong> KR915851</li><li><strong>Fitting:</strong> 2G11</li><li><strong>Lichtbron:</strong> TC-L Compactfluorescentie 4-pins</li><li><strong>IP-waarde:</strong> IP20</li><li><strong>Afmetingen:</strong> H 6 cm x B 70 cm x L 40 cm</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1258</admarkt:categoryId>
-    <admarkt:price>22500</admarkt:price>
+    <admarkt:vendorId>MP-0014</admarkt:vendorId>
+    <admarkt:title>Osram Dulux L 55W 830 2G11 warmwit - 6 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Osram Dulux L compacte tl-lampen, 55 watt, 4800 lumen.</p><p>Lichtkleur 3000K, warmwit. Fitting 2G11, 4-pins.</p><p>U koopt de hele set van 6 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Osram</li></ul><p>Op voorraad: 6 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>3500</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/a/4/f/a4fe2b326f34d/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/3/0/9/3098884ceb421/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0014/3af0588b1473.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0014/229663a4edd7.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0014/3c47f1128882.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -332,22 +340,22 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Kreon</admarkt:brand>
+    <admarkt:brand>Osram</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L0293040912</admarkt:vendorId>
-    <admarkt:title>Delta Light Hela S Trimless WW UC Wandlamp wit</admarkt:title>
-    <admarkt:description><![CDATA[<p>Hela S Trimless WW UC</p><ul><li><strong>Merk:</strong> Delta Light</li><li><strong>Artikelcode:</strong> 304 09 12 UC</li><li><strong>Fitting:</strong> Led</li><li><strong>Afmetingen:</strong> H 3.9 cm x B 3.7 cm x L 3.7 cm</li></ul><p>Op voorraad: 6 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1622</admarkt:categoryId>
-    <admarkt:price>3509</admarkt:price>
+    <admarkt:vendorId>MP-0015</admarkt:vendorId>
+    <admarkt:title>Osram Lumilux T5 HO 24W 840 koelwit G5 - 25 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Osram Lumilux HO (high output) T5 tl-buizen, 24 watt.</p><p>Lichtkleur 840: 4000K, koelwit. Fitting G5.</p><p>U koopt de hele set van 25 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Osram</li></ul><p>Op voorraad: 25 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>3500</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/3/d/9/3d9655b83e50a/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/8/a/a/8aacd2b77e083/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0015/ce080f33dc14.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0015/a3bb9c9d9c86.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -356,22 +364,22 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Delta Light</admarkt:brand>
+    <admarkt:brand>Osram</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L022952511</admarkt:vendorId>
-    <admarkt:title>Kreon Down 55 Spot wit</admarkt:title>
-    <admarkt:description><![CDATA[<ul><li><strong>Merk:</strong> Kreon</li><li><strong>Artikelcode:</strong> KR952511 UC</li><li><strong>Fitting:</strong> GU10</li><li><strong>Lichtbron:</strong> QPAR16 230V halogeen reflectorlamp</li><li><strong>Vermogen:</strong> 8.4 W</li><li><strong>Lichtkleur:</strong> 2700 K</li><li><strong>IP-waarde:</strong> IP20</li><li><strong>Afmetingen:</strong> H 9 cm x B 7.4 cm x L 8 cm</li></ul><p>Op voorraad: 5 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>2762</admarkt:categoryId>
-    <admarkt:price>4547</admarkt:price>
+    <admarkt:vendorId>MP-0016</admarkt:vendorId>
+    <admarkt:title>Quantore toners voor HP Color LaserJet 3500 - set 4 kleuren</admarkt:title>
+    <admarkt:description><![CDATA[<p>Set van 4 Quantore toners (huismerk) voor de HP Color LaserJet 3500:</p><p>- zwart, vervangt Q2670A</p><p>- cyaan, vervangt Q2671A</p><p>- geel, vervangt Q2672A</p><p>- magenta, vervangt Q2673A</p><p>Oudere voorraad; de dozen hebben gebruikssporen.</p><p>U koopt de hele set van 4 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Quantore</li></ul><p>Op voorraad: 4 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>1416</admarkt:categoryId>
+    <admarkt:price>4500</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/b/3/5/b357161635531/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/e/4/e/e4e2373aa17b5/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0016/8bb35a061a7d.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0016/99e773bd1dbe.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -380,22 +388,22 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Kreon</admarkt:brand>
+    <admarkt:brand>Quantore</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L022975653</admarkt:vendorId>
-    <admarkt:title>Kreon Mini Side in-line Wandlamp aluminium</admarkt:title>
-    <admarkt:description><![CDATA[<ul><li><strong>Merk:</strong> Kreon</li><li><strong>Artikelcode:</strong> KR975653 UC</li><li><strong>Fitting:</strong> G4</li><li><strong>Lichtbron:</strong> QT9-AX 12V halogeen steeklampje</li><li><strong>Vermogen:</strong> 3 W</li><li><strong>Lichtkleur:</strong> 2700 K</li><li><strong>Lichtopbrengst:</strong> 140 lm</li><li><strong>IP-waarde:</strong> IP40</li><li><strong>Afmetingen:</strong> H 20.5 cm x B 6 cm x L 10 cm</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1622</admarkt:categoryId>
-    <admarkt:price>4358</admarkt:price>
+    <admarkt:vendorId>MP-0017</admarkt:vendorId>
+    <admarkt:title>HP toners Color LaserJet 2550 2820 2840 - 3 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Drie originele HP-toners voor de HP Color LaserJet 2550, 2820 en 2840:</p><p>- zwart 122A (Q3960A)</p><p>- cyaan Q3971A</p><p>- magenta Q3963A</p><p>Geel zit er niet bij. Oudere voorraad; de dozen hebben gebruikssporen.</p><p>U koopt de hele set van 3 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> HP</li></ul><p>Op voorraad: 3 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>1416</admarkt:categoryId>
+    <admarkt:price>3500</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/c/e/8/ce8d06a0d3f7a/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/7/d/47d674f618cdf/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0017/42af41e6e6cc.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0017/855e71a8dcd4.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -404,26 +412,22 @@
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Kreon</admarkt:brand>
+    <admarkt:brand>HP</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L044W11074509</admarkt:vendorId>
-    <admarkt:title>Modular Duell Wall LED 900lm GIUC Wandlamp wit</admarkt:title>
-    <admarkt:description><![CDATA[<p>Duell Wall LED van Modular is een up- en down lighter en bevat twee zuinige LEDs. 
-
-Duell Wall is gemaakt van twee ovalen geëxtrudeerde aluminium vormen die door middel van een tussenruimte thermisch onderbroken worden. Deze behuizing wordt gemonteerd op een balkvormige muurbevestiging.  
-
-Aangeboden kleurcombinatie is wit met champagnekleurige binnenkant. Niet dimaar.</p><ul><li><strong>Merk:</strong> Modular</li><li><strong>Artikelcode:</strong> 11074509UC</li><li><strong>Fitting:</strong> Led</li><li><strong>Lichtbron:</strong> LED-module LED-systeem (bijv. Fortimo, Reo, etc.)</li><li><strong>Lichtkleur:</strong> 2700 K</li><li><strong>Lichtopbrengst:</strong> 945 lm</li><li><strong>IP-waarde:</strong> IP20</li><li><strong>Afmetingen:</strong> H 16 cm x B 15.2 cm x L 7.2 cm</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>1622</admarkt:categoryId>
-    <admarkt:price>24615</admarkt:price>
+    <admarkt:vendorId>MP-0018</admarkt:vendorId>
+    <admarkt:title>Quantore toner vervangt HP CB436A zwart - 3 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Quantore toners (huismerk), zwart, vervangen HP CB436A.</p><p>Volgens de doos voor HP LaserJet P1505, P1506, M1120 en M1522. Opbrengst 2.000 pagina's per toner.</p><p>Oudere voorraad.</p><p>U koopt de hele set van 3 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Quantore</li></ul><p>Op voorraad: 3 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>1416</admarkt:categoryId>
+    <admarkt:price>3000</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/b/f/8/bf8259bf0dee9/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/c/d/5/cd5e1f8eba409/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0018/cca11d5e1022.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0018/e7a0ec8b27fa.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -432,26 +436,21 @@ Aangeboden kleurcombinatie is wit met champagnekleurige binnenkant. Niet dimaar.
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:gtin>5413987181986</admarkt:gtin>
-    <admarkt:brand>Modular</admarkt:brand>
+    <admarkt:brand>Quantore</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L1978127003</admarkt:vendorId>
-    <admarkt:title>Ares Alfia Mini UC Wand Tuinverlichting antraciet</admarkt:title>
-    <admarkt:description><![CDATA[<p>Mini Alfia, 60W QT14, antraciet (excl. box)</p><ul><li><strong>Merk:</strong> Ares</li><li><strong>Artikelcode:</strong> 812700.3 UC</li><li><strong>Fitting:</strong> G9</li><li><strong>Lichtbron:</strong> QT14 230V halogeen steeklampje</li><li><strong>Vermogen:</strong> 4 W</li><li><strong>Lichtkleur:</strong> 4000 K</li><li><strong>Lichtopbrengst:</strong> 179 lm</li><li><strong>IP-waarde:</strong> IP54</li><li><strong>Afmetingen:</strong> H 12 cm x B 6 cm x L 12 cm</li></ul><p>Op voorraad: 2 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>281</admarkt:categoryId>
-    <admarkt:price>5372</admarkt:price>
+    <admarkt:vendorId>MP-0019</admarkt:vendorId>
+    <admarkt:title>Quantore toner voor Canon 3500B002 zwart</admarkt:title>
+    <admarkt:description><![CDATA[<p>Quantore toner (huismerk), zwart, vervangt Canon 3500B002.</p><p>Volgens de doos voor Canon MF4410, 4430, 4450, 4550, 4570, 4580, D550 en Fax L150 en L170. Opbrengst 2.100 pagina's.</p><p>Oudere voorraad.</p><p>Het gaat om 1 stuk.</p><ul><li><strong>Merk:</strong> Quantore</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>1416</admarkt:categoryId>
+    <admarkt:price>1250</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/5/3/4538bdfcf3d9f/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/0/8/0/080f95df239e4/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/5/3/4538bf1072f9d/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/7/6/476d91e8f7929/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/4/8/d/48dfe1c2e39a6/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0019/0bf2cbfea819.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -460,22 +459,22 @@ Aangeboden kleurcombinatie is wit met champagnekleurige binnenkant. Niet dimaar.
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:brand>Ares</admarkt:brand>
+    <admarkt:brand>Quantore</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
   <admarkt:ad>
-    <admarkt:vendorId>L02902715501W</admarkt:vendorId>
-    <admarkt:title>Delta Light MiniGrid In Trimless 1 50 UC Spot wit</admarkt:title>
-    <admarkt:description><![CDATA[<p>30° kantelbaar, getoonde afbeelding is in de zwarte versie.</p><ul><li><strong>Merk:</strong> Delta Light</li><li><strong>Artikelcode:</strong> 202 71 55 01 W UC</li><li><strong>Fitting:</strong> GU5-3 / MR16</li><li><strong>Lichtbron:</strong> QR-CBC51 12V halogeen reflectorlamp  51mm</li><li><strong>Vermogen:</strong> 35 W</li><li><strong>IP-waarde:</strong> IP20</li><li><strong>Afmetingen:</strong> H 13 cm x B 10.4 cm x L 10.4 cm</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit voorraad van Brink Licht. Prijs is inclusief 21% btw; u ontvangt een factuur.</p>]]></admarkt:description>
-    <admarkt:categoryId>2762</admarkt:categoryId>
-    <admarkt:price>4158</admarkt:price>
+    <admarkt:vendorId>MP-0020</admarkt:vendorId>
+    <admarkt:title>HP 82 en HP 10 inkt voor DesignJet 500 800 - 5 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Vijf originele HP-inktcartridges van 69 ml:</p><p>- 2x HP 82 cyaan</p><p>- 2x HP 82 magenta</p><p>- 1x HP 10 zwart</p><p>Volgens de doos onder andere voor de HP DesignJet 500, 510 en 800.</p><p>Oudere voorraad: vraag gerust naar de datum op de verpakking.</p><p>U koopt de hele set van 5 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> HP</li></ul><p>Op voorraad: 5 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>1416</admarkt:categoryId>
+    <admarkt:price>5000</admarkt:price>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
-    <admarkt:sellerName>Brink Licht</admarkt:sellerName>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
     <admarkt:status>PAUSED</admarkt:status>
     <admarkt:media>
-      <admarkt:image url="https://xis.brinklicht.nl/images/6/d/f/6df26c1bd0249/original.jpg"/>
-      <admarkt:image url="https://xis.brinklicht.nl/images/f/2/4/f246f693a22fd/original.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0020/7e9910848ce8.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0020/0a2071518bc6.jpg"/>
     </admarkt:media>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
@@ -484,8 +483,426 @@ Aangeboden kleurcombinatie is wit met champagnekleurige binnenkant. Niet dimaar.
         <admarkt:time>2d-5d</admarkt:time>
       </admarkt:shippingOption>
     </admarkt:shippingOptions>
-    <admarkt:gtin>5414823016820</admarkt:gtin>
-    <admarkt:brand>Delta Light</admarkt:brand>
+    <admarkt:brand>HP</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0021</admarkt:vendorId>
+    <admarkt:title>Canon Maxify 1500XL inktcartridge zwart</admarkt:title>
+    <admarkt:description><![CDATA[<p>Originele Canon 1500XL inktcartridge, zwart, voor Canon Maxify-printers.</p><p>Oudere voorraad: vraag gerust naar de datum op de verpakking.</p><p>Het gaat om 1 stuk.</p><ul><li><strong>Merk:</strong> Canon</li></ul><p>Op voorraad: 1 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>1416</admarkt:categoryId>
+    <admarkt:price>1500</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0021/d0a72a1eb606.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Canon</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0022</admarkt:vendorId>
+    <admarkt:title>Partij DDS datatapes Maxell HP Sony - 10 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Partij van 10 datatapes (4 mm data cartridges):</p><p>- 5x Maxell DDS, 90 m, 2 GB</p><p>- 4x HP DDS-2, 120 m, 4 GB (8 GB gecomprimeerd)</p><p>- 1x Sony DDS-4 Premium 150P, 150 m, 20 GB (40 GB gecomprimeerd)</p><p>U koopt de hele set van 10 stuks; de prijs is voor de set.</p><p>Op voorraad: 10 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>341</admarkt:categoryId>
+    <admarkt:price>2500</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0022/b88ac4feef38.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0022/316d82dee17b.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0022/26cf26f1e979.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0023</admarkt:vendorId>
+    <admarkt:title>Philips Master PL-L 24W 830 4-pins 2G11 - 8 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Philips Master PL-L 4P compacte tl-lampen, 24 watt, 1800 lumen.</p><p>Lichtkleur 830: 3000K, warmwit. Fitting 2G11, 4-pins.</p><p>U koopt de hele set van 8 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Philips</li></ul><p>Op voorraad: 8 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2750</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0023/5e74463d73f0.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0023/f6feacff2dcb.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Philips</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0024</admarkt:vendorId>
+    <admarkt:title>Globelamp G95 opaal 40W E27 - 10 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Grote bolle gloeilampen (globe) met opaal glas, 40 watt.</p><p>Fitting E27, 230V. Doorsnede 95 mm, lengte 138 mm.</p><p>U koopt de hele set van 10 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Global-Lux</li><li><strong>Kleur:</strong> opaal</li></ul><p>Op voorraad: 10 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>3500</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0024/8cc2ba124f22.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0024/7fcc4394397d.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Global-Lux</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+    <admarkt:color>opaal</admarkt:color>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0025</admarkt:vendorId>
+    <admarkt:title>Leuci gloeilamp opaal 60W E27 - 10 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Leuci Goccia gloeilampen met opaal glas, 60 watt, 680 lumen.</p><p>Fitting E27, 230V.</p><p>U koopt de hele set van 10 stuks; de prijs is voor de set.</p><p>meerdere beschikbaar</p><ul><li><strong>Merk:</strong> Leuci</li><li><strong>Kleur:</strong> opaal</li></ul><p>Op voorraad: 10 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2000</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0025/2b64f27c7813.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0025/c4926214b0dd.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Leuci</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+    <admarkt:color>opaal</admarkt:color>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0026</admarkt:vendorId>
+    <admarkt:title>Globelamp 80 mm opaal 40W E27 - 10 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>LAES bolle gloeilampen (globe) met opaal glas, 40 watt.</p><p>Fitting E27, 230V. Doorsnede 80 mm.</p><p>U koopt de hele set van 10 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> LAES</li><li><strong>Kleur:</strong> opaal</li></ul><p>Op voorraad: 10 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2750</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0026/576056379e2d.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0026/47b5960ce322.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>LAES</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+    <admarkt:color>opaal</admarkt:color>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0027</admarkt:vendorId>
+    <admarkt:title>Megaman spaarlamp kaars 5W E14 2700K warmwit - 18 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Megaman Ultra Compact Candle spaarlampen in kaarsvorm, 5 watt (vergelijkbaar met 25 watt).</p><p>Lichtkleur 2700K, warmwit. Fitting E14, 220-240V.</p><p>Levensduur volgens fabrikant 15.000 uur.</p><p>U koopt de hele set van 18 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Megaman</li></ul><p>Op voorraad: 18 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2500</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0027/f94b27ccc076.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0027/e3097599eaaa.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0027/7e739f2cc511.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Megaman</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0028</admarkt:vendorId>
+    <admarkt:title>Osram Dulux Longlife spaarlamp 22W E27 2500K - 7 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Osram Dulux Intelligent Longlife spaarlampen, 22 watt (volgens de verpakking vergelijkbaar met 103 watt), 1440 lumen.</p><p>Lichtkleur 2500K, extra warmwit (Lumilux Warm Comfort). Fitting E27.</p><p>U koopt de hele set van 7 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Osram</li></ul><p>Op voorraad: 7 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>3500</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0028/c64047bf20d8.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0028/0839e2be6406.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0028/eb369cb80efd.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Osram</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0029</admarkt:vendorId>
+    <admarkt:title>Osram Dulux L 36W 830 2G11 warmwit - 7 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Osram Dulux L compacte tl-lampen, 36 watt, 2900 lumen.</p><p>Lichtkleur 830: 3000K, warmwit. Fitting 2G11, 4-pins.</p><p>U koopt de hele set van 7 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Osram</li></ul><p>Op voorraad: 7 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>3500</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0029/3c5c425d69ce.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0029/0a6c4e6851bd.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0029/14e771bf63d5.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Osram</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0030</admarkt:vendorId>
+    <admarkt:title>Dura kaarslamp met tip 60W E14 helder - 10 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Duralamp windstootkaarsen (kaarslampen met tip) van helder glas, 60 watt.</p><p>Fitting E14, 230V.</p><p>U koopt de hele set van 10 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Duralamp</li><li><strong>Kleur:</strong> helder</li></ul><p>Op voorraad: 10 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2000</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0030/446f2e1885ed.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0030/7844cc3268b2.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Duralamp</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+    <admarkt:color>helder</admarkt:color>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0031</admarkt:vendorId>
+    <admarkt:title>Kaarslamp met tip 40W E14 mat - 10 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Windstootkaarsen (kaarslampen met tip) van mat glas, 40 watt.</p><p>Fitting E14, 230V. Levensduur volgens de verpakking 1000 uur.</p><p>U koopt de hele set van 10 stuks; de prijs is voor de set.</p><p>Op voorraad: 10 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2000</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0031/3feefc190792.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0031/8bd79ab7cbd6.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0031/8d09189268aa.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0032</admarkt:vendorId>
+    <admarkt:title>Philips kaarslamp met tip 40W E14 helder - 10 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Philips windstootkaarsen (BXS35, kaarslampen met tip) van helder glas, 40 watt.</p><p>Fitting E14, 230V. Levensduur volgens de verpakking 1000 uur.</p><p>U koopt de hele set van 10 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Philips</li><li><strong>Kleur:</strong> helder</li></ul><p>Op voorraad: 10 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2250</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0032/7708e690b4d5.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0032/dc3404b13894.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0032/9f945a8c28b8.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Philips</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+    <admarkt:color>helder</admarkt:color>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0033</admarkt:vendorId>
+    <admarkt:title>Duralux T/E 42W 830 GX24q-4 warmwit - 2 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Duralamp Duralux T/E compacte tl-lampen, 42 watt.</p><p>Lichtkleur 830: 3000K, warmwit. Fitting GX24q-4, 4-pins.</p><p>Fabriekscode 1D080383.</p><p>U koopt de hele set van 2 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Duralamp</li></ul><p>Op voorraad: 2 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>1250</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0033/a7717de4ae24.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0033/7f6b1961bdff.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0033/b2ccd1348f08.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Duralamp</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0034</admarkt:vendorId>
+    <admarkt:title>Philips TL5 Circular 40W 830 ronde tl 2GX13 - 3 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Philips Master TL5 Circular, ronde tl-lampen van 40 watt.</p><p>Lichtkleur 830: 3000K, warmwit. Fitting 2GX13.</p><p>U koopt de hele set van 3 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Philips</li></ul><p>Op voorraad: 3 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>4500</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0034/bc19e349c520.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0034/fbc5a9c0eeaa.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Philips</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0035</admarkt:vendorId>
+    <admarkt:title>Partij gloeilampen E14 en E27 - 9 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Gemengde partij van 9 gloeilampen, 230V:</p><p>- 1x grote globelamp 40W E27 helder</p><p>- 2x kaarslamp 25W E14 helder</p><p>- 2x kogellamp 15W E27 helder</p><p>- 2x buislampje 25x57 mm 15W E14 mat</p><p>- 2x kaarslamp met tip E14</p><p>U koopt de hele set van 9 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Duralamp</li></ul><p>Op voorraad: 9 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>1250</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0035/b32edd80e022.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0035/fd4c5dd2d358.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0035/6ef466d53927.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Duralamp</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0036</admarkt:vendorId>
+    <admarkt:title>Philips kogellamp 15W E14 mat - 10 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Philips kogellampen (P45) van mat glas, 15 watt, 120 lumen.</p><p>Fitting E14, 230V. Levensduur volgens de verpakking 1000 uur.</p><p>Verpakt per 2 stuks: u ontvangt 5 doosjes.</p><p>U koopt de hele set van 10 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Philips</li></ul><p>Op voorraad: 10 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>2000</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0036/1c3ef40307a0.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0036/76be466e5e6b.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Philips</admarkt:brand>
+    <admarkt:condition>new</admarkt:condition>
+  </admarkt:ad>
+  <admarkt:ad>
+    <admarkt:vendorId>MP-0037</admarkt:vendorId>
+    <admarkt:title>Philips Master TL5 HE 14W 830 G5 warmwit - 10 stuks</admarkt:title>
+    <admarkt:description><![CDATA[<p>Philips Master TL5 HE (high efficiency) tl-buizen, 14 watt.</p><p>Lichtkleur 830: 3000K, warmwit. Fitting G5.</p><p>U koopt de hele set van 10 stuks; de prijs is voor de set.</p><ul><li><strong>Merk:</strong> Philips</li></ul><p>Op voorraad: 10 stuks.</p><p>Nieuw en ongebruikt, uit eigen voorraad.</p>]]></admarkt:description>
+    <admarkt:categoryId>2760</admarkt:categoryId>
+    <admarkt:price>3000</admarkt:price>
+    <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
+    <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
+    <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
+    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:media>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0037/bafcba7bbf1a.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0037/7f5b26e27d5e.jpg"/>
+      <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0037/85ac658a6b95.jpg"/>
+    </admarkt:media>
+    <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>SHIP</admarkt:shippingType>
+        <admarkt:cost>695</admarkt:cost>
+        <admarkt:time>2d-5d</admarkt:time>
+      </admarkt:shippingOption>
+    </admarkt:shippingOptions>
+    <admarkt:brand>Philips</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
   </admarkt:ad>
 </admarkt:ads>
