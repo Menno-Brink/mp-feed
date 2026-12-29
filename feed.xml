@@ -19,6 +19,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -48,6 +52,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -75,6 +83,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -105,6 +117,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -132,6 +148,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -162,6 +182,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -191,6 +215,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -218,6 +246,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -247,6 +279,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -274,6 +310,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -304,6 +344,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -332,6 +376,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -362,6 +410,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -391,6 +443,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -418,6 +474,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -447,6 +507,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -474,6 +538,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -503,6 +571,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -529,6 +601,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -558,6 +634,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -584,6 +664,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -614,6 +698,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -640,6 +728,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -668,6 +760,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -698,6 +794,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -726,6 +826,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -757,6 +861,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -785,6 +893,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -815,6 +927,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -842,6 +958,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -873,6 +993,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -900,6 +1024,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -931,6 +1059,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -958,6 +1090,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -988,6 +1124,10 @@
     </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
+      <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
         <admarkt:time>2d-5d</admarkt:time>
@@ -1015,6 +1155,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
@@ -1044,6 +1188,10 @@
       <admarkt:totalBudget>100</admarkt:totalBudget>
     </admarkt:budget>
     <admarkt:shippingOptions>
+      <admarkt:shippingOption>
+        <admarkt:shippingType>PICKUP</admarkt:shippingType>
+        <admarkt:location>3454PW</admarkt:location>
+      </admarkt:shippingOption>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
         <admarkt:cost>695</admarkt:cost>
