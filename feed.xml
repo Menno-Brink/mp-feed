@@ -9,10 +9,14 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0001/281d9a3f37d1.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -32,12 +36,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0002/8379732dd714.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0002/2177c87ea25c.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0002/91f3613e3e31.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -57,11 +65,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0003/474d68b76599.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0003/e319c22d9b80.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -81,12 +93,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0004/6ebe51d9e192.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0004/b1f4df85b2b2.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0004/516bcf3d56b7.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -106,11 +122,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0005/1dccbc869501.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0005/3c1bd035fcdf.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -130,12 +150,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0006/809cdef46ff3.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0006/a2be877ac902.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0006/697ca06ace94.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -155,12 +179,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0007/bd93ce36dc10.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0007/49b6cf9704d9.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0007/0eba9263d2e5.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -180,11 +208,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0008/04a7d5daf0ef.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0008/550088f88c3b.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -204,11 +236,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0009/9c98d12a9ab5.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0009/01a3bf41f039.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -228,11 +264,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0010/80dbef1c92b0.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0010/93452a4feda1.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -252,12 +292,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0011/6d3dcd3ca9b5.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0011/f016f2547634.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0011/2b93fc9c68e6.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -277,12 +321,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0012/903f3ba643f7.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0012/d5b96c3f3c2c.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0012/393a8f1f9a25.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -302,12 +350,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0013/3220ba301f30.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0013/268ac2a19312.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0013/ec36bf7b8104.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -327,12 +379,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0014/3af0588b1473.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0014/229663a4edd7.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0014/3c47f1128882.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -352,11 +408,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0015/ce080f33dc14.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0015/a3bb9c9d9c86.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -376,11 +436,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0016/8bb35a061a7d.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0016/99e773bd1dbe.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -400,11 +464,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0017/42af41e6e6cc.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0017/855e71a8dcd4.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -424,11 +492,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0018/cca11d5e1022.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0018/e7a0ec8b27fa.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -448,10 +520,14 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0019/0bf2cbfea819.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -471,11 +547,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0020/7e9910848ce8.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0020/0a2071518bc6.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -495,10 +575,14 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0021/d0a72a1eb606.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -518,12 +602,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0022/b88ac4feef38.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0022/316d82dee17b.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0022/26cf26f1e979.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -542,11 +630,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0023/5e74463d73f0.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0023/f6feacff2dcb.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -566,11 +658,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0024/8cc2ba124f22.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0024/7fcc4394397d.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -591,11 +687,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0025/2b64f27c7813.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0025/c4926214b0dd.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -616,11 +716,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0026/576056379e2d.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0026/47b5960ce322.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -641,12 +745,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0027/f94b27ccc076.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0027/e3097599eaaa.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0027/7e739f2cc511.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -666,12 +774,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0028/c64047bf20d8.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0028/0839e2be6406.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0028/eb369cb80efd.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -691,12 +803,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0029/3c5c425d69ce.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0029/0a6c4e6851bd.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0029/14e771bf63d5.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -716,11 +832,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0030/446f2e1885ed.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0030/7844cc3268b2.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -741,12 +861,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0031/3feefc190792.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0031/8bd79ab7cbd6.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0031/8d09189268aa.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -765,12 +889,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0032/7708e690b4d5.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0032/dc3404b13894.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0032/9f945a8c28b8.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -791,12 +919,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0033/a7717de4ae24.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0033/7f6b1961bdff.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0033/b2ccd1348f08.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -816,11 +948,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0034/bc19e349c520.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0034/fbc5a9c0eeaa.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -840,12 +976,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0035/b32edd80e022.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0035/fd4c5dd2d358.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0035/6ef466d53927.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -865,11 +1005,15 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0036/1c3ef40307a0.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0036/76be466e5e6b.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
@@ -889,12 +1033,16 @@
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Lampen Uitverkoop</admarkt:sellerName>
-    <admarkt:status>PAUSED</admarkt:status>
+    <admarkt:status>ACTIVE</admarkt:status>
     <admarkt:media>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0037/bafcba7bbf1a.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0037/7f5b26e27d5e.jpg"/>
       <admarkt:image url="https://raw.githubusercontent.com/Menno-Brink/mp-feed/main/fotos/MP-0037/85ac658a6b95.jpg"/>
     </admarkt:media>
+    <admarkt:budget>
+      <admarkt:cpc>2</admarkt:cpc>
+      <admarkt:totalBudget>100</admarkt:totalBudget>
+    </admarkt:budget>
     <admarkt:shippingOptions>
       <admarkt:shippingOption>
         <admarkt:shippingType>SHIP</admarkt:shippingType>
